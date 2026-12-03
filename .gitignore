@@ -1,0 +1,12 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv/
+.ruff_cache/
+.env
+.idea/
+
+# AoC asks not to publish puzzle inputs
+inputs/
